@@ -14,3 +14,23 @@ POST /api/v1/register
 }
 
 ```
+
+## Login
+
+```
+POST /api/v1/login
+
+{
+	"email" : "mithin@sayonetech.com",
+	"password" : "asdf1234"
+}
+
+```
+### Response Codes
+
+* **200** - Success
+* **401** - Not Authorised
+
+
+
+
