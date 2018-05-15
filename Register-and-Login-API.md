@@ -3,6 +3,14 @@
 ```
 POST /api/v1/register
 
-Params {"dob","email","fname","gender","id","lname","m_app_version","m_signed_in","password","points"} 
+{
+	"username" : "mithin",
+	"email": "mithin@sayonetech.com",
+	"first_name" : "Mithin",
+	"last_name" : "Thomas",
+	"phone" : "9895257843",
+	"password" : "asdf1234"
+
+}
 
 ```
