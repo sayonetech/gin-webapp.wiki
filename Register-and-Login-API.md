@@ -29,7 +29,7 @@ POST /api/v1/login
 ### Response Codes
 
 * **200** - Success
-* **401** - Not Authorised
+* **403** - Forbidden
 
 
 
